@@ -15,7 +15,7 @@
 # [4] Radio Technical Commission for Maritime Services (RTCM), Differential GNSS (Global Navigation Satellite Systems) Services - Version 3, RTCM Standard 10403.3, Apr. 24 2020.
 # [5] European Union Agency for the Space Programme, Galileo High Accuracy Service Signal-in-Space Interface Control Document (HAS SIS ICD), Issue 1.0 May 2022.
 # [6] Cabinet Office, Government of Japan, Quasi-Zenith Satellite System Interface Specification Multi-GNSS Advanced Orbit and Clock Augmentation - Precise Point Positioning, IS-QZSS-MDC-004-Draft, May 2025.
-# [7] Cabinet Office, Government of Japan, Quasi-Zenith Satellite System Interface Specification Multi-GNSS Advanced Orbit and Clock Augmentation - Precise Point Positioning, IS-QZSS-MDC-005-Draft, Oct. 2026.
+# [7] Cabinet Office, Government of Japan, Quasi-Zenith Satellite System Interface Specification Multi-GNSS Advanced Orbit and Clock Augmentation - Precise Point Positioning, IS-QZSS-MDC-005, Nov. 2026.
 
 import sys
 
