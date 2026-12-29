@@ -14,7 +14,7 @@ authors = [
     { name = "Satoshi Takahashi", email = "yoronneko@users.noreply.github.com" },
 ]
 dependencies = [
-    "bitstring",
+    "bitstring<5",
     "galois",
     "numpy",
 ]

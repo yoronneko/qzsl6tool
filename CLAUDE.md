@@ -9,7 +9,7 @@ QZS L6 Tool is a Python-based CLI toolkit for displaying and converting GNSS (Gl
 ## Setup
 
 ```bash
-pip3 install bitstring galois numpy
+pip3 install -r requirements.txt
 ```
 
 Python 3.10+ required (`requires-python` in `pyproject.toml`).
